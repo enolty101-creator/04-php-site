@@ -1,6 +1,10 @@
 <?php
+declare(strict_types=1);
+
 $pageTitle = 'About';
 require_once __DIR__ . '/includes/config.php';
+require_once __DIR__ . '/includes/functions.php';
+require_once __DIR__ . '/includes/data.php';
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -25,6 +29,27 @@ require_once __DIR__ . '/includes/header.php';
                 <p>Life gets busy. We’re here to make one part of it feel lighter. Our small, friendly team takes time to understand what matters to you and treats every home with respect.</p>
                 <p>From the first hello to the final check, we aim to make the whole experience feel straightforward and reassuring. No fuss—just considered care and a space you can enjoy.</p>
                 <a class="button button-primary" href="contact.php">Say hello</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section section-pad">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Meet the people behind the polish</p>
+                    <h2>A friendly face, every visit</h2>
+                </div>
+            </div>
+            <div class="team-grid">
+                <?php foreach ($team as $member): ?>
+                    <article class="team-card">
+                        <span class="team-initial" aria-hidden="true"><?= e(strtoupper(substr($member['name'], 0, 1))) ?></span>
+                        <h3><?= e($member['name']) ?></h3>
+                        <p class="team-role"><?= e($member['role']) ?></p>
+                        <p><?= e($member['bio']) ?></p>
+                    </article>
+                <?php endforeach; ?>
             </div>
         </div>
     </section>

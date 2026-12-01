@@ -1,7 +1,10 @@
+<?php
+declare(strict_types=1);
+?>
     <footer class="site-footer">
         <div class="container footer-inner">
-            <p>&copy; <?= date('Y') ?> <?= htmlspecialchars($siteName, ENT_QUOTES, 'UTF-8') ?>. All rights reserved.</p>
-            <a href="mailto:<?= htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8') ?></a>
+            <p>&copy; <?= e(date('Y')) ?> <?= e($siteName) ?>. All rights reserved.</p>
+            <a href="mailto:<?= e($contactEmail) ?>"><?= e($contactEmail) ?></a>
         </div>
     </footer>
 </body>

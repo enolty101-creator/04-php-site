@@ -1,6 +1,9 @@
 <?php
+declare(strict_types=1);
+
 $pageTitle = 'Contact';
 require_once __DIR__ . '/includes/config.php';
+require_once __DIR__ . '/includes/functions.php';
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -19,13 +22,13 @@ require_once __DIR__ . '/includes/header.php';
                 <p class="eyebrow">Get in touch</p>
                 <h2>We’d love to hear from you.</h2>
                 <p>For questions, service details, or to talk through what your home needs, send us an email. We’ll get back to you as soon as we can.</p>
-                <a class="contact-email" href="mailto:<?= htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8') ?></a>
+                <a class="contact-email" href="mailto:<?= e($contactEmail) ?>"><?= e($contactEmail) ?></a>
             </div>
             <aside class="contact-card">
                 <span class="contact-card-icon" aria-hidden="true">✉</span>
                 <h3>A good place to start</h3>
                 <p>Let us know which service you’re interested in, a little about your space, and when you’d like us to visit.</p>
-                <a class="button button-primary" href="mailto:<?= htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8') ?>">Email our team</a>
+                <a class="button button-primary" href="mailto:<?= e($contactEmail) ?>">Email our team</a>
                 <p class="small-note">This link opens your default email app.</p>
             </aside>
         </div>
