@@ -2,6 +2,10 @@
 
 A small, multi-page PHP 8 website for a fictional cleaning business. It demonstrates reusable PHP includes, data-driven service and team pages, server-side form validation, and a password-protected local submissions viewer.
 
+## Project description
+
+Prime Cleaners Ltd is a fictional local cleaning business. This site presents its services and team, accepts contact enquiries, and provides a basic password-protected page for reviewing locally stored submissions.
+
 ## Features
 
 - Shared site configuration, header, footer, and navigation.
