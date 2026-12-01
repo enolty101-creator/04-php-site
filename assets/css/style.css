@@ -247,6 +247,22 @@ h3 { margin-bottom: 11px; font-size: 20px; font-weight: 700; letter-spacing: -.5
 .form-alert-success { color: #245c4d; background: #e5f2e9; }
 .form-alert-error { color: #8d2923; background: #fae9e6; }
 .contact-form-card .button { cursor: pointer; font-family: inherit; }
+.messages-section { padding-top: 65px; }
+.messages-login { max-width: 470px; margin: 0 auto; padding: 32px; border: 1px solid var(--line); border-radius: 14px; background: #f8faf7; box-shadow: var(--shadow); }
+.messages-login h2, .messages-heading h2 { font-size: 27px; letter-spacing: -.8px; }
+.messages-login > p:not(.form-alert) { color: var(--muted); font-size: 14px; }
+.messages-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 25px; }
+.messages-heading h2 { display: flex; align-items: center; gap: 12px; margin: 0; }
+.messages-heading .eyebrow { margin-bottom: 7px; }
+.count-badge { display: inline-grid; min-width: 31px; height: 31px; padding: 0 8px; place-items: center; border-radius: 20px; color: var(--green-dark); background: var(--mint); font-family: 'DM Sans', sans-serif; font-size: 13px; letter-spacing: 0; }
+.messages-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 11px; }
+.messages-table { width: 100%; border-collapse: collapse; background: var(--white); font-size: 13px; }
+.messages-table th, .messages-table td { padding: 13px 15px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.messages-table th { color: var(--green-dark); background: #f6f8f5; font-size: 11px; letter-spacing: .5px; text-transform: uppercase; white-space: nowrap; }
+.messages-table tbody tr:last-child td { border-bottom: 0; }
+.messages-table td { color: var(--muted); }
+.messages-table .message-cell { min-width: 220px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.messages-table .empty-messages { padding: 30px; text-align: center; }
 .contact-card { padding: 35px; border: 1px solid var(--line); border-radius: 14px; background: #f8faf7; box-shadow: var(--shadow); }
 .contact-card-icon { display: grid; width: 45px; height: 45px; margin-bottom: 24px; place-items: center; border-radius: 12px; color: var(--green); background: var(--mint); font-size: 20px; }
 .contact-card p { color: var(--muted); font-size: 14px; line-height: 1.8; }
@@ -277,6 +293,7 @@ h3 { margin-bottom: 11px; font-size: 20px; font-weight: 700; letter-spacing: -.5
     .story-art { min-height: 330px; }
     .contact-grid { gap: 32px; }
     .contact-form-card { padding: 25px; }
+    .messages-heading { align-items: flex-start; flex-direction: column; }
 }
 
 @media (max-width: 520px) {
@@ -298,6 +315,7 @@ h3 { margin-bottom: 11px; font-size: 20px; font-weight: 700; letter-spacing: -.5
     .page-hero { padding: 62px 0; }
     .contact-card { padding: 27px; }
     .contact-form-card { padding: 22px; }
+    .messages-login { padding: 23px; }
     .footer-inner { align-items: flex-start; flex-direction: column; }
 }
 
